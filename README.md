@@ -67,19 +67,19 @@ Kontoauszüge als Datei einlesen, Buchungen zuordnen, Einnahmen und Ausgaben im 
 
 ## Ihre Daten bleiben bei Ihnen
 
-- **Kein Server, kein Konto.** Alles liegt verschlüsselt auf Ihrem Computer oder USB-Stick.
+- **Kein Server, kein Konto.** Alles liegt auf Ihrem Computer oder USB-Stick. Die Datenbank ist verschlüsselt. Die lesbaren Kopien im Ordner der App sind es nicht: Für die Excel-Tabellen können Sie ein Passwort festlegen, und die Kopien lassen sich in den Einstellungen ganz abschalten.
 - Öffnen mit Passwort, automatische Sperre
 - Automatisches, verschlüsseltes **Backup** auf ein zweites Laufwerk
 - **Aufbewahrungsfrist** einstellbar, gelöscht wird erst nach Ihrer Bestätigung
 
 ## Auch auf dem Handy und in Dunkel
 
-Zur App gehört eine Fassung für Android. Mac und Handy gleichen sich im selben WLAN direkt miteinander ab. Die Android-App gibt es zurzeit nur auf Anfrage.
+Zur App gehört eine Fassung für Android. Mac und Handy gleichen sich im selben WLAN direkt miteinander ab. Auch das Handy kann Briefe mit der Kamera aufnehmen, an Aufgaben erinnern und mit dem Fingerabdruck öffnen. Diktat und KI gibt es nur am Mac.
 
 ![Die App auf dem Handy](bilder/handy.jpg)
 ![Dunkles Aussehen](bilder/dunkel.jpg)
 
-## Installieren
+## Am Mac installieren
 
 Für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12.
 
@@ -88,6 +88,16 @@ Für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12.
 3. „Systemeinstellungen“, „Datenschutz & Sicherheit“ öffnen, ganz nach unten gehen und auf „Dennoch öffnen“ klicken.
 
 Neue Versionen meldet die App danach selbst.
+
+## Auf dem Android-Handy installieren
+
+Ab Android 8. Die App kommt von hier und nicht aus dem Play Store, darum fragt das Handy einmal nach.
+
+1. Am Handy **[Betreuung-Android.apk herunterladen](https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Android.apk)** und die Datei öffnen.
+2. Meldet das Handy, dass es aus dieser Quelle keine Apps installieren darf, tippen Sie auf „Einstellungen“ und erlauben Sie es für Ihren Browser. Dann zurück und auf „Installieren“ tippen. Danach können Sie die Erlaubnis wieder ausschalten.
+3. Haben Sie schon eine ältere Fassung der App, installieren Sie die neue einfach darüber. Ihre Daten bleiben.
+
+Neue Versionen meldet die App danach selbst und installiert sie, wenn Sie zustimmen.
 
 ## Lizenz kaufen
 
