@@ -1,29 +1,85 @@
-<img src="symbol.png" width="96" alt="">
+<p align="center"><img src="symbol.png" width="112" alt="Symbol der App: zwei Menschen"></p>
+<h1 align="center">Betreuung</h1>
+<p align="center"><b>Vergütung, Anträge und Akten für berufliche Betreuerinnen und Betreuer in Bayern.</b><br>Alles an einem Ort, verschlüsselt auf Ihrem eigenen Mac. Ohne Server und ohne Anmeldung.</p>
+<p align="center"><a href="https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Mac.zip"><b>⬇︎ Für den Mac herunterladen</b></a><br>14 Tage kostenlos testen</p>
 
-# Betreuung
+![Übersicht der App auf dem Mac und auf dem Handy](bilder/start.jpg)
 
-Die App für berufliche Betreuerinnen und Betreuer in Bayern. Sie rechnet die Vergütung aus, füllt den Antrag an das Amtsgericht als PDF aus und führt die Akten Ihrer Betreuten: Fristen, Berichte, Briefe, Konten und Dokumente.
+## Der Vergütungsantrag in wenigen Minuten
 
-- **Ihre Daten bleiben bei Ihnen.** Es gibt keinen Server. Alles liegt verschlüsselt auf Ihrem Computer oder USB-Stick.
-- Diktieren und Texte korrigieren mit KI, ganz auf Ihrem Computer
-- Automatisches, verschlüsseltes Backup auf ein zweites Laufwerk
+Die App weiß, wann die nächste Rechnung möglich ist, und rechnet die Pauschalen nach dem VBVG aus: nach Stufe, Wohnform, Vermögen und Dauer der Betreuung. Sie prüfen vier kurze Schritte und erhalten den ausgefüllten Antrag an das Amtsgericht als PDF.
 
-## Herunterladen
+- Wechsel mitten im Zeitraum, etwa ein Umzug ins Heim, werden richtig aufgeteilt
+- Mehrere offene Quartale in einem Antrag
+- Verschickt wird nur, was Sie selbst geprüft haben
 
-**[Neueste Version für den Mac](https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Mac.zip)**, für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12
+![Der fertige Vergütungsantrag zum Prüfen](bilder/antrag.jpg)
 
-1. Die Datei öffnen und „Betreuung“ in den Ordner „Programme“ ziehen.
+## Auf einen Blick: Was ist bezahlt?
+
+Ein Klick auf den Zeitraum öffnet den Jahreskalender. **Gold** ist fällig, **Grau** ist verschickt, **Grün** ist bezahlt. Für die Steuer speichern Sie alle Rechnungen eines Jahres als Tabelle.
+
+![Jahreskalender mit bezahlten und offenen Zeiträumen](bilder/kalender.jpg)
+
+## Eine Akte für jeden Menschen
+
+Kontakt, Gericht, Aufgabenbereiche, Gesundheit, Ansprechpartner, Besuche, Aufgaben und Dokumente. Läuft eine Genehmigung oder ein Bescheid ab, steht das ganz oben und auf der Startseite.
+
+![Akte einer betreuten Person](bilder/akte.jpg)
+
+- Dokumente legt die App nach Person und Art sortiert ab
+- Anfangsbericht, Jahresbericht und Schlussbericht mit Vorlagen
+- Aufgaben und Fristen, auch regelmäßig wiederkehrende
+- Betreute aus einer vorhandenen Tabelle übernehmen
+
+## Briefe, die sich selbst ausfüllen
+
+Vorlagen für Bank, Krankenkasse, Rentenversicherung, Sozialamt, Vermieter und Gericht. Name, Geburtsdatum und Aktenzeichen setzt die App ein, die fertige Seite sehen Sie daneben. Alle Vorlagen können Sie ändern und eigene anlegen.
+
+![Brief an eine Bank mit eingesetzten Angaben](bilder/brief.jpg)
+
+- **Diktieren** statt tippen, auf dem Mac auch in anderen Programmen
+- **Texte verbessern** mit KI, mit Vorschau jeder Änderung
+- **Textkürzel** für Sätze, die Sie oft brauchen
+
+Diktat und KI arbeiten auf Ihrem Mac. Dafür lädt die App einmalig ein Sprachmodell herunter, danach verlassen Ihre Texte das Gerät nicht.
+
+## Vermögen und Rechnungslegung
+
+Kontoauszüge als Datei einlesen, Buchungen zuordnen, Einnahmen und Ausgaben im Blick. Daraus entstehen Rechnungslegung und Vermögensübersicht als PDF.
+
+![Finanzen einer betreuten Person](bilder/finanzen.jpg)
+
+## Ihre Daten bleiben bei Ihnen
+
+- **Kein Server, kein Konto.** Alles liegt verschlüsselt auf Ihrem Computer oder USB-Stick.
+- Öffnen mit Passwort, automatische Sperre
+- Automatisches, verschlüsseltes **Backup** auf ein zweites Laufwerk
+- **Aufbewahrungsfrist** einstellbar, gelöscht wird erst nach Ihrer Bestätigung
+
+## Auch auf dem Handy und in Dunkel
+
+Zur App gehört eine Fassung für Android. Mac und Handy gleichen sich im selben WLAN direkt miteinander ab. Die Android-App gibt es zurzeit nur auf Anfrage.
+
+![Die App auf dem Handy](bilder/handy.jpg)
+![Dunkles Aussehen](bilder/dunkel.jpg)
+
+## Installieren
+
+Für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12.
+
+1. **[Betreuung-Mac.zip herunterladen](https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Mac.zip)**, öffnen und „Betreuung“ in den Ordner „Programme“ ziehen.
 2. Die App öffnen. Beim ersten Mal meldet der Mac, dass er den Entwickler nicht prüfen kann. Klicken Sie auf „Fertig“.
 3. „Systemeinstellungen“, „Datenschutz & Sicherheit“ öffnen, ganz nach unten gehen und auf „Dennoch öffnen“ klicken.
 
 Neue Versionen meldet die App danach selbst.
 
-## Kosten
+## Lizenz kaufen
 
-Sie können die App 14 Tage kostenlos ausprobieren. Danach brauchen Sie eine Lizenz. Schreiben Sie dafür an **franknekko@gmail.com**. Auch ohne Lizenz bleiben alle Ihre Daten zugänglich.
+Sie testen die App 14 Tage kostenlos und ohne Angabe von Daten. Danach brauchen Sie eine Lizenz. Schreiben Sie dafür an **franknekko@gmail.com**. Auch ohne Lizenz bleiben alle Ihre Daten zugänglich.
 
-## Hinweise
+## Gut zu wissen
 
-Bitte prüfen Sie jeden Antrag, bevor Sie ihn verschicken. Die App verschickt nichts von selbst und ersetzt keine Rechtsberatung.
+Bitte prüfen Sie jeden Antrag, bevor Sie ihn verschicken. Die App ersetzt keine Rechtsberatung und ist kein Angebot einer Behörde. Alle Personen auf den Bildern sind erfunden.
 
-Der Quellcode ist nicht öffentlich. Alle Rechte vorbehalten. Die enthaltene freie Software und ihre Lizenzen stehen in der App unter „Einstellungen“, „Lizenz und Updates“.
+Der Quellcode ist nicht öffentlich. Alle Rechte vorbehalten. Die enthaltene freie Software und ihre Lizenzen stehen in der App unter „Einstellungen“, „Lizenz und Updates“ und in [dieser Datei](Freie-Software-Lizenzen.txt).
