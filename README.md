@@ -10,7 +10,7 @@ Die App für berufliche Betreuerinnen und Betreuer in Bayern. Sie rechnet die Ve
 
 ## Herunterladen
 
-**[Neueste Version für den Mac](https://github.com/franknekko/betreuerverguetung-updates/releases/latest/download/Betreuung-Mac.zip)**, für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12
+**[Neueste Version für den Mac](https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Mac.zip)**, für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12
 
 1. Die Datei öffnen und „Betreuung“ in den Ordner „Programme“ ziehen.
 2. Die App öffnen. Beim ersten Mal meldet der Mac, dass er den Entwickler nicht prüfen kann. Klicken Sie auf „Fertig“.
