@@ -28,9 +28,24 @@ Kontakt, Gericht, Aufgabenbereiche, Gesundheit, Ansprechpartner, Besuche, Aufgab
 ![Akte einer betreuten Person](bilder/akte.jpg)
 
 - Dokumente legt die App nach Person und Art sortiert ab
+- Dateien hinein und hinaus einfach mit der Maus ziehen
 - Anfangsbericht, Jahresbericht und Schlussbericht mit Vorlagen
 - Aufgaben und Fristen, auch regelmäßig wiederkehrende
 - Betreute aus einer vorhandenen Tabelle übernehmen
+
+## Post scannen, und die App sortiert sie ein
+
+Ein Brief kommt, Sie klicken auf „Brief scannen“. Die App liest den Text und erkennt, was es ist und wen es betrifft: Beschluss vom Gericht, Bescheid, Rechnung, Mahnung, Arztbrief und rund 40 weitere Arten. Sie prüfen den Vorschlag neben dem Brief und legen ihn ab.
+
+![Gescannter Bescheid mit Vorschlag für Person, Art und Datum](bilder/scannen.jpg)
+
+- **Person, Name, Datum und Gültigkeit** schlägt die App vor, Sie haben das letzte Wort
+- **Bescheide, die ablaufen,** stehen rechtzeitig vorher auf der Übersicht
+- **Fristen** wie ein Widerspruch werden auf Wunsch zur Aufgabe
+- **Jeder Scanner, den Ihr Mac kennt,** am Kabel oder im WLAN. PDFs und Fotos ziehen Sie einfach in das Fenster
+- **Suchbare PDFs:** Der Text im Scan lässt sich finden und kopieren
+
+Texterkennung und KI laufen auf Ihrem Mac, kein Brief geht ins Internet. Die KI kann sich irren, bitte vergleichen Sie vor allem Person und Fristen.
 
 ## Briefe, die sich selbst ausfüllen
 
