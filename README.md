@@ -1,37 +1,62 @@
 <p align="center"><img src="symbol.png" width="112" alt="Symbol der App: zwei Menschen"></p>
 <h1 align="center">Betreuung</h1>
-<p align="center"><b>Vergütung, Anträge und Akten für berufliche Betreuerinnen und Betreuer in Bayern.</b><br>Alles an einem Ort, verschlüsselt auf Ihrem eigenen Mac. Ohne Server und ohne Anmeldung.</p>
-<p align="center"><a href="https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Mac.zip"><b>⬇︎ Für den Mac herunterladen</b></a><br>14 Tage kostenlos testen</p>
+<p align="center"><b>Vergütung, Fristen, Briefe und Akten für berufliche Betreuerinnen und Betreuer in Bayern.</b><br>Alles an einem Ort, verschlüsselt auf Ihrem eigenen Gerät. Ohne Server und ohne Anmeldung.</p>
+<p align="center"><a href="https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Mac.zip"><b>⬇︎ Mac</b></a> &nbsp;·&nbsp; <a href="https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Windows.zip"><b>⬇︎ Windows</b></a> &nbsp;·&nbsp; <a href="https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Android.apk"><b>⬇︎ Android</b></a><br>14 Tage kostenlos testen · <a href="#am-mac-installieren">So wird installiert</a></p>
 
-![Übersicht der App auf dem Mac und auf dem Handy](bilder/start.jpg)
+![Startseite der App am Mac und auf dem Handy](bilder/start.jpg)
+
+**Was fällig ist, steht vorn.** Die Startseite zeigt, welche Rechnungen Sie heute verschicken können, was noch nicht bezahlt ist und welche Bescheide und Genehmigungen bald ablaufen.
+
+| | |
+|---|---|
+| **[Vergütung](#der-vergütungsantrag-in-wenigen-minuten)** | Pauschalen berechnen, Antrag ausfüllen, Zahlungen verfolgen |
+| **[Akte](#eine-akte-für-jeden-menschen)** | Kontakt, Verlauf, Aufgaben, Finanzen, Berichte und Dokumente je Person |
+| **[Aufgaben](#aufgaben-und-fristen)** | Mit Uhrzeit, Erinnerung und Wiederholung |
+| **[Post](#post-scannen-und-die-app-sortiert-sie-ein)** | Scannen, Text erkennen, richtig einsortieren |
+| **[Briefe](#briefe-die-sich-selbst-ausfüllen)** | Über 40 Vorlagen, fast 800 Adressen, Ihre Unterschrift |
+| **[Finanzen](#vermögen-und-rechnungslegung)** | Kontoauszüge, Vermögen, Rechnungslegung |
+| **[Excel](#excel-rein-und-raus)** | Vorhandene Tabellen übernehmen, Tabelle für die Steuer |
+| **[Sicherheit](#ihre-daten-bleiben-bei-ihnen)** | Verschlüsselt, mit automatischem Backup |
 
 ## Der Vergütungsantrag in wenigen Minuten
 
 Die App weiß, wann die nächste Rechnung möglich ist, und rechnet die Pauschalen nach dem VBVG aus: nach Stufe, Wohnform, Vermögen und Dauer der Betreuung. Sie prüfen vier kurze Schritte und erhalten den ausgefüllten Antrag an das Amtsgericht als PDF.
 
-- Wechsel mitten im Zeitraum, etwa ein Umzug ins Heim, werden richtig aufgeteilt
-- Mehrere offene Quartale in einem Antrag
-- Verschickt wird nur, was Sie selbst geprüft haben
-
 ![Der fertige Vergütungsantrag zum Prüfen](bilder/antrag.jpg)
 
-## Auf einen Blick: Was ist bezahlt?
+- Wechsel mitten im Zeitraum, etwa ein Umzug ins Heim, werden richtig aufgeteilt
+- Mehrere offene Quartale in einem Antrag
+- Wohnen, Vermögen und Auszahlung bleiben je Person für das nächste Mal gemerkt
+- Vergütungssätze und eigene Beträge stehen in einer Tabelle, die Sie ändern können
+- Verschickt wird nur, was Sie selbst geprüft haben
 
-Ein Klick auf den Zeitraum öffnet den Jahreskalender. **Gold** ist fällig, **Grau** ist verschickt, **Grün** ist bezahlt. Für die Steuer speichern Sie alle Rechnungen eines Jahres als Tabelle.
+### Auf einen Blick: Was ist bezahlt?
 
-![Jahreskalender mit bezahlten und offenen Zeiträumen](bilder/kalender.jpg)
+Ein Klick auf den Zeitraum öffnet den Jahreskalender. **Gold** ist fällig, **Grau** ist verschickt, **Grün** ist bezahlt. Auf der Seite „Rechnungen“ zeigen Balken die Vergütung je Monat, ein Klick darauf öffnet die Rechnungen dazu.
+
+![Jahreskalender mit bezahlten und fälligen Zeiträumen](bilder/kalender.jpg)
 
 ## Eine Akte für jeden Menschen
 
-Kontakt, Gericht, Aufgabenbereiche, Gesundheit, Ansprechpartner, Besuche, Aufgaben und Dokumente. Läuft eine Genehmigung oder ein Bescheid ab, steht das ganz oben und auf der Startseite.
+Kontakt, Gericht, Aufgabenbereiche, Gesundheit und Ansprechpartner stehen zusammen. Läuft eine Genehmigung oder ein Bescheid ab, sehen Sie das ganz oben und auf der Startseite.
 
 ![Akte einer betreuten Person](bilder/akte.jpg)
 
-- Dokumente legt die App nach Person und Art sortiert ab
-- Dateien hinein und hinaus einfach mit der Maus ziehen
-- Anfangsbericht, Jahresbericht und Schlussbericht mit Vorlagen
-- Aufgaben und Fristen, auch regelmäßig wiederkehrende
-- Betreute aus einer vorhandenen Tabelle übernehmen
+- **Anrufen, WhatsApp und E-Mail** direkt neben der Nummer
+- **Verlauf** für Besuche, Telefonate und Notizen, auf Wunsch mit Dauer
+- **Berichte ans Gericht:** Anfangsbericht, Jahresbericht und Schlussbericht, mit fertigen Texten für verschiedene Lagen
+- **Checklisten** für wiederkehrende Abläufe
+- **Papierkorb:** Gelöschtes lässt sich 30 Tage lang zurückholen, auch eine ganze Akte
+
+## Aufgaben und Fristen
+
+Sortiert nach Überfällig, Heute, Morgen, Nächste 7 Tage und später. Eine Aufgabe kann zu einer Person gehören oder nur zu Ihnen.
+
+![Eine Aufgabe mit Kalender, Uhrzeit und Erinnerung](bilder/aufgabe.jpg)
+
+- Uhrzeit, Ende, Erinnerung und Wiederholung
+- Notizen mit Listen zum Abhaken und angehängten Dateien
+- Das Handy erinnert auch, wenn die App geschlossen ist
 
 ## Post scannen, und die App sortiert sie ein
 
@@ -40,24 +65,40 @@ Ein Brief kommt, Sie klicken auf „Brief scannen“. Die App liest den Text und
 ![Gescannter Bescheid mit Vorschlag für Person, Art und Datum](bilder/scannen.jpg)
 
 - **Person, Name, Datum und Gültigkeit** schlägt die App vor, Sie haben das letzte Wort
-- **Bescheide, die ablaufen,** stehen rechtzeitig vorher auf der Übersicht
+- **Bescheide, die ablaufen,** stehen rechtzeitig vorher auf der Startseite
 - **Fristen** wie ein Widerspruch werden auf Wunsch zur Aufgabe
-- **Jeder Scanner, den Ihr Mac kennt,** am Kabel oder im WLAN. PDFs und Fotos ziehen Sie einfach in das Fenster
+- **Am Mac** geht jeder Scanner, den der Mac kennt. **Unter Windows** ziehen Sie den Scan als PDF oder Bild in die App. **Am Handy** nehmen Sie den Brief mit der Kamera auf und legen ihn selbst ab
 - **Suchbare PDFs:** Der Text im Scan lässt sich finden und kopieren
 
-Texterkennung und KI laufen auf Ihrem Mac, kein Brief geht ins Internet. Die KI kann sich irren, bitte vergleichen Sie vor allem Person und Fristen.
+Texterkennung und KI laufen auf Ihrem Computer, kein Brief geht dafür ins Internet. Die KI kann sich irren, bitte vergleichen Sie vor allem Person und Fristen.
 
 ## Briefe, die sich selbst ausfüllen
 
-Vorlagen für Bank, Krankenkasse, Rentenversicherung, Sozialamt, Vermieter und Gericht. Name, Geburtsdatum und Aktenzeichen setzt die App ein, die fertige Seite sehen Sie daneben. Alle Vorlagen können Sie ändern und eigene anlegen.
+Über 40 Vorlagen für Bank, Krankenkasse, Pflegekasse, Rentenversicherung, Jobcenter, Sozialamt, Bezirk, Finanzamt, Vermieter, Energieversorger, Gläubiger, Gericht und mehr. Name, Geburtsdatum und Aktenzeichen setzt die App ein, die fertige Seite sehen Sie daneben. Was noch fehlt, klicken Sie an und wählen aus.
 
-![Brief an eine Bank mit eingesetzten Angaben](bilder/brief.jpg)
+![Brief an einen Vermieter mit Auswahl für eine Lücke](bilder/brief.jpg)
 
-- **Diktieren** statt tippen, auf dem Mac auch in anderen Programmen
+- **Fast 800 Adressen** in Bayern sind schon da: Betreuungsgerichte, Betreuungsstellen, Jobcenter, Sozialämter, Finanzämter, Krankenkassen, Banken und mehr
+- **Ihre Unterschrift** als Bild, von der App freigeschnitten
+- **Drucken, E-Mail, Justizpostfach oder Speichern** in einem Schritt, mit Falzmarken für den Umschlag
+- **Eigene Vorlagen** anlegen und jede vorhandene ändern
+- **Diktieren** statt tippen, auch in anderen Programmen
 - **Texte verbessern** mit KI, mit Vorschau jeder Änderung
 - **Textkürzel** für Sätze, die Sie oft brauchen
 
-Diktat und KI arbeiten auf Ihrem Mac. Dafür lädt die App einmalig ein Sprachmodell herunter, danach verlassen Ihre Texte das Gerät nicht.
+Diktat und KI gibt es am Computer. Dafür lädt die App auf Wunsch einmalig ein Sprachmodell herunter, danach verlassen Ihre Texte dafür das Gerät nicht.
+
+## Alle Dokumente an einem Ort
+
+Die App legt Dokumente nach Person und Art sortiert ab. Auf der Seite „Dokumente“ finden Sie alles zusammen, mit Filtern für Person, Art, Empfänger und Jahr. Dateien ziehen Sie einfach mit der Maus hinein und hinaus.
+
+![Alle Dokumente und Briefe mit Filtern](bilder/dokumente.jpg)
+
+### Finden, auch mit Tippfehler
+
+Eine Suche für alles: Personen, Aufgaben, Verlauf, Briefe, Berichte, Dokumente und Adressen.
+
+![Suche mit einem Tippfehler und passenden Treffern](bilder/suche.jpg)
 
 ## Vermögen und Rechnungslegung
 
@@ -65,18 +106,37 @@ Kontoauszüge als Datei einlesen, Buchungen zuordnen, Einnahmen und Ausgaben im 
 
 ![Finanzen einer betreuten Person](bilder/finanzen.jpg)
 
+## Excel rein und raus
+
+- **Übernehmen:** Betreute und Rechnungen aus Ihren vorhandenen Tabellen einlesen, auch aus geschützten
+- **Für die Steuer:** alle Rechnungen eines Jahres mit Zahlungseingang als eine Tabelle. Jede Datei bekommt ein eigenes Passwort, das die App für Sie aufbewahrt
+- **Immer aktuell:** Am Computer pflegt die App zusätzlich lesbare Tabellen in ihrem Ordner, auf Wunsch mit Passwort
+
+## Welche Betreuung macht viel Arbeit?
+
+Die Statistik zeigt Zeit und Vergütung je Person, dazu eigene Auswertungen. Sie ist zuerst ausgeblendet und lässt sich in den Einstellungen unter „Aussehen“ einschalten.
+
+![Statistik mit Arbeitszeit je Person](bilder/statistik.jpg)
+
 ## Ihre Daten bleiben bei Ihnen
 
-- **Kein Server, kein Konto.** Alles liegt auf Ihrem Computer oder USB-Stick. Die Datenbank ist verschlüsselt. Die lesbaren Kopien im Ordner der App sind es nicht: Für die Excel-Tabellen können Sie ein Passwort festlegen, und die Kopien lassen sich in den Einstellungen ganz abschalten.
-- Öffnen mit Passwort, automatische Sperre
-- Automatisches, verschlüsseltes **Backup** auf ein zweites Laufwerk
+- **Kein Server, kein Konto.** Alles liegt auf Ihrem Computer, USB-Stick oder Handy. Die Datenbank ist verschlüsselt
+- **Lesbare Kopien** der Dokumente und Tabellen legt die App am Computer in ihrem Ordner ab, damit Sie sie auch ohne die App öffnen können. Sie sind nicht verschlüsselt. In den Einstellungen lassen sie sich ganz abschalten
+- **Passwort und automatische Sperre,** am Handy auch mit Fingerabdruck
+- **Automatisches Backup,** immer verschlüsselt, auf ein zweites Laufwerk
 - **Aufbewahrungsfrist** einstellbar, gelöscht wird erst nach Ihrer Bestätigung
 
-## Auch auf dem Handy und in Dunkel
+## Auch auf dem Handy
 
-Zur App gehört eine Fassung für Android. Mac und Handy gleichen sich im selben WLAN direkt miteinander ab. Auch das Handy kann Briefe mit der Kamera aufnehmen, an Aufgaben erinnern und mit dem Fingerabdruck öffnen. Diktat und KI gibt es nur am Mac.
+Computer und Handy gleichen sich im selben WLAN direkt miteinander ab. Unterwegs haben Sie Akten, Aufgaben und Rechnungen dabei. Diktat, KI und das Erkennen von Briefen gibt es nur am Computer.
 
-![Die App auf dem Handy](bilder/handy.jpg)
+![Die App auf dem Handy, hell und dunkel](bilder/handy.jpg)
+
+## Angenehm zu bedienen
+
+In fünf kurzen Seiten ist alles eingerichtet. Große Schrift, helles oder dunkles Aussehen und Tastenkürzel für alles, was Sie oft brauchen.
+
+![Die Einrichtung beim ersten Start](bilder/einrichtung.jpg)
 ![Dunkles Aussehen](bilder/dunkel.jpg)
 
 ## Am Mac installieren
@@ -88,6 +148,18 @@ Für Macs mit Apple-Chip (M1 oder neuer) ab macOS 12.
 3. „Systemeinstellungen“, „Datenschutz & Sicherheit“ öffnen, ganz nach unten gehen und auf „Dennoch öffnen“ klicken.
 
 Neue Versionen meldet die App danach selbst.
+
+## Unter Windows vom USB-Stick
+
+![Die App unter Windows](bilder/windows.jpg)
+
+Für Windows 10 und 11. Nichts wird installiert: Programm und Daten liegen zusammen auf dem Stick, und Sie arbeiten zu Hause und im Büro mit demselben Stand. Das Backup ist verschlüsselt. Die Dokumente liegen auf dem Stick zusätzlich lesbar im Ordner „Betreute“, das lässt sich in den Einstellungen abschalten.
+
+1. **[Betreuung-Windows.zip herunterladen](https://github.com/franknekko/betreuung/releases/latest/download/Betreuung-Windows.zip)**, mit der rechten Maustaste anklicken und „Alle extrahieren“ wählen. Als Ziel den USB-Stick nehmen.
+2. Auf dem Stick „Betreuung“ öffnen. Beim ersten Mal warnt Windows vielleicht vor einer unbekannten App. Klicken Sie auf „Weitere Informationen“ und „Trotzdem ausführen“.
+3. In der App das Backup einrichten, am besten an jedem Computer.
+
+Ein Scanner lässt sich unter Windows nicht direkt ansprechen. Ziehen Sie den gescannten Brief als PDF oder Bild in die App, sie liest und sortiert ihn genauso ein.
 
 ## Auf dem Android-Handy installieren
 
